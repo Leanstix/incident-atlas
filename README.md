@@ -58,7 +58,7 @@ The Pages workflow runs the dependency audit, unit tests, TypeScript checks and 
 
 ## Contribution to AI Connect
 
-While inspecting the SDK, I reproduced an attachment-byte-count defect: base64 padding is counted as file bytes, which rejects attachments exactly at `maxBytes`. [Issue #576](https://github.com/tensorpass/aiconnect/issues/576) contains the runnable reproduction and actual output. The SDK requires maintainer acceptance before a behavior-changing fix; the fix PR is pending that acceptance.
+While inspecting the SDK, I reproduced an attachment-byte-count defect: base64 padding is counted as file bytes, which rejects attachments exactly at `maxBytes`. [Issue #576](https://github.com/tensorpass/aiconnect/issues/576) contains the runnable reproduction and actual output. A tested patch is prepared in [a draft PR on my fork](https://github.com/Leanstix/aiconnect/pull/1): all 1,551 SDK tests pass, along with lint, typecheck, build and the required audit threshold. The upstream submission is pending maintainer acceptance of the issue. This demonstration still uses the published SDK, not the fork's patch.
 
 ## Author and license
 

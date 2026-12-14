@@ -32,4 +32,6 @@ The first GitHub Actions verification job passed. Its initial deployment failed 
 
 No live model round trip has been tested: the test browser has no connected AI Wallet or OpenRouter account. Use your own account to check the provider response and evidence citations before treating this as a fully verified AI demonstration.
 
-The upstream SDK fix is pending maintainer acceptance of [issue #576](https://github.com/tensorpass/aiconnect/issues/576). AI Connect's AGENTS.md and CONTRIBUTING.md require acceptance before a behavior-changing patch, and two independent peer approvals on the latest commit before a PR is considered. No fix PR has been opened and no review or merge is claimed.
+The upstream SDK submission is pending maintainer acceptance of [issue #576](https://github.com/tensorpass/aiconnect/issues/576). A preparatory [draft PR on Leanstix/aiconnect](https://github.com/Leanstix/aiconnect/pull/1) holds the patch at commit 3a8e03ccc047542a86397021c388ef4e5f9d9379. Seven new regression tests fail against the original code; all 11 attachment tests and the full suite of 1,551 SDK tests pass with the fix. Lint, typecheck, build and the high-severity audit threshold pass. The SDK dependency tree has one low-severity minimatch advisory; the demo's separate dependency audit found none.
+
+The draft is on the author's fork, not submitted upstream. AI Connect requires accepted issues and two independent peer approvals before upstream consideration. No acceptance, peer review or merge is claimed. The demo continues to use published AI Connect 0.1.23.
