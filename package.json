@@ -1,0 +1,25 @@
+{
+  "name": "incident-atlas",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "dev": "vite --host 0.0.0.0",
+    "build": "tsc --noEmit && vite build",
+    "test": "node --test src/*.test.ts",
+    "preview": "vite preview --host 0.0.0.0"
+  },
+  "dependencies": {
+    "@tensorpass/aiconnect": "0.1.23",
+    "@tensorpass/aiconnect-react": "0.1.23",
+    "react": "^19.3.1",
+    "react-dom": "^19.3.1"
+  },
+  "devDependencies": {
+    "@types/react": "^19.3.0",
+    "@types/react-dom": "^19.2.0",
+    "typescript": "~6.0.3",
+    "vite": "^8.4.3"
+  },
+  "engines": { "node": ">=26" }
+}
